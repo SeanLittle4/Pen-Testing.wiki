@@ -1,3 +1,6 @@
+
+
+
 __nmap__  - used for host discovery on local network
 * nmap  -sn [ip network] » Host discovery ping scan
 * nmap -sT [target host] » TCP connect scan
@@ -9,4 +12,4 @@ __nmap__  - used for host discovery on local network
 * nmap -p 1-100 [target host] » scanning port ranges
 * nmap -sU -sS -p U:137-139,T:137-139,445 [target host] 
 * nmap --script=[scriptname] [target host] » executes scripts
-/Users/seanlittle/Desktop/Screen Shot 2018-10-05 at 2.35.26 PM.png
+![](/Users/seanlittle/Desktop/Screen Shot 2018-10-05 at 2.35.26 PM.png)
