@@ -8,4 +8,4 @@ __nmap__  - used for host discovery on local network
 * nmap -A [target IP address] » aggressive scan
 * nmap -p 1-100 [target host] » scanning port ranges
 * nmap -sU -sS -p U:137-139,T:137-139,445 [target host] 
-* nmap --script=[scriptname] [target host] »executes scripts
+* nmap --script=[scriptname] [target host] » executes scripts
