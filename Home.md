@@ -10,3 +10,8 @@ __nmap__  - used for host discovery on local network
 * nmap -p 1-100 [target host] » scanning port ranges
 * nmap -sU -sS -p U:137-139,T:137-139,445 [target host] 
 * nmap --script=[scriptname] [target host] » executes scripts
+
+__For SMB exploits:__
+*  enum4linux [target host] » lists vulnerabilities on target host
+*  Search metasploit for scripts for those vulnerabilities
+*  Add payloads » use show payloads in metasploit, reverse tcp shell is most reliable
