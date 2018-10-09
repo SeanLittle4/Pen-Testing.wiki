@@ -14,6 +14,6 @@ __nmap__  - used for host discovery on local network
 
 __For SMB exploits (ports 135, 139, 445):__
 *  enum4linux [target host] » Enumeration
-*  nmap -vv -Pn --script smb-vuln* [target ip]
+*  nmap -vv -Pn --script smb-vuln* [target ip] » returns known vulnerabilities with system
 *  Search metasploit for scripts for those vulnerabilities
 *  Add payloads » use show payloads in metasploit, reverse tcp shell is most reliable
