@@ -1,6 +1,6 @@
 __Metasploit search tips__
 * "search help"
-* Can use keywords. Ex: "search type:exploits
+* Can use keywords. Ex: "search type:exploits"
 * search the metasploit db for exploits. Can be narrowed down to the specific system you are trying to compromise. After an exploit is chosen, choose the appropriate payload. The best option is to establish a reverse shell. If using an exploit not on Metasploit, you need to set up a multi handler to listen for the response (metasploit automatically does this) Order of recommended payloads is:
   * windows/meterpreter/reverse_tcp
   * java/meterpreter/reverse_tcp
