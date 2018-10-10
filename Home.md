@@ -21,6 +21,12 @@ __Metasploit search tips__
   * Payloads: Payload attached to exploit
   * Post: Programs to use after establishing shell
 
+__Exploit-db__
+* searchploit » Show options
+* searchsploit -u » update database
+* searchploit [term]
+
+
 __Meterpreter__
 * type "shell" to drop to native shell
 
