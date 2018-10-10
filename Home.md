@@ -21,6 +21,8 @@ __Metasploit search tips__
   * Payloads: Payload attached to exploit
   * Post: Programs to use after establishing shell
 
+__Meterpreter__
+* type "shell" to drop to native shell
 
 __nmap__  - used for host discovery on local network
 * nmap  -sn [ip network] » Host discovery ping scan
