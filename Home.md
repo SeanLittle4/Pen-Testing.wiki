@@ -1,19 +1,23 @@
 __Metasploit search tips__
 * search the metasploit db for exploits. Can be narrowed down to the specific system you are trying to compromise. After an exploit is chosen. Choose the appropriate payload. Order of payloads recommended payloads is:
   * windows/meterpreter/reverse_tcp
-java/meterpreter/reverse_tcp
-php/meterpreter/reverse_tcp
-php/meterpreter_reverse_tcp
-ruby/shell_reverse_tcp
-cmd/unix/interact
-cmd/unix/reverse
-cmd/unix/reverse_perl
-cmd/unix/reverse_netcat_gaping
-windows/meterpreter/reverse_nonx_tcp
-windows/meterpreter/reverse_ord_tcp
-windows/shell/reverse_tcp
-generic/shell_reverse_tcp  
-
+  * java/meterpreter/reverse_tcp
+  * php/meterpreter/reverse_tcp
+  * php/meterpreter_reverse_tcp
+  * ruby/shell_reverse_tcp
+  * cmd/unix/interact
+  * cmd/unix/reverse
+  * cmd/unix/reverse_perl
+  * cmd/unix/reverse_netcat_gaping
+  * windows/meterpreter/reverse_nonx_tcp
+  * windows/meterpreter/reverse_ord_tcp
+  * windows/shell/reverse_tcp
+  * generic/shell_reverse_tcp  
+* There are 4 categories of programs to choose from:
+  * Auxilary: Good for scanning (probably correct)
+  * Exploits: Specific exploits for systems
+  * Payloads: Payload attached to exploit
+  * Post: Programs to use after establishing shell
 
 __nmap__  - used for host discovery on local network
 * nmap  -sn [ip network] » Host discovery ping scan
