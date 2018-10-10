@@ -1,5 +1,5 @@
 __Metasploit search tips__
-* search the metasploit db for exploits. Can be narrowed down to the specific system you are trying to compromise. After an exploit is chosen. Choose the appropriate payload. Order of payloads recommended payloads is:
+* search the metasploit db for exploits. Can be narrowed down to the specific system you are trying to compromise. After an exploit is chosen. Choose the appropriate payload. Order of recommended payloads is:
   * windows/meterpreter/reverse_tcp
   * java/meterpreter/reverse_tcp
   * php/meterpreter/reverse_tcp
