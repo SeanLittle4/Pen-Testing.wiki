@@ -1,3 +1,10 @@
+__Web Shells__
+* Nikto » Web Server assessment tool to locate vulnerabilities. 
+```
+nikto -h [target ip][optional: port] » Default is port 80
+```
+
+
 __Reverse Shells__
 * bash
 ``` 
@@ -62,6 +69,7 @@ __Meterpreter__
 * type "shell" to drop to native shell
 
 __nmap__  - used for host discovery on local network
+```
 * nmap  -sn [ip network] » Host discovery ping scan
 * nmap -sT [target host] » TCP connect scan
 * nmap -sS [target host] » TCP SYN scan
@@ -73,7 +81,7 @@ __nmap__  - used for host discovery on local network
 * nmap -sU -sS -p U:137-139,T:137-139,445 [target host] 
 * nmap --script=[scriptname] [target host] » executes scripts
 * nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities based on key words
-
+```
 __For SMB exploits (ports 135, 139, 445):__
 *  enum4linux [target host] » Enumeration
 *  nmap -vv -Pn --script smb-vuln* [target ip] » returns known vulnerabilities with system
