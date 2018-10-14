@@ -12,7 +12,7 @@ sudo -l » All the sudo commands the current user can run
 sudo su - » Switch user to root
 sudo vi » open any file as root
 sudo nano » open any file as root
-
+```
 
 
 __Web Servers__
