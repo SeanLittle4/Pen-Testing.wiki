@@ -1,4 +1,21 @@
-__Web Shells__
+__Local Enumeration on Target Machine__
+```
+ id
+ whoami
+```
+* LinEnum script
+* Look for world writable scripts, directories, chron jobs, SUID files you can modify,
+* Try to modify etc/shadow or etc/sudoers
+* Good sudo commands
+```
+sudo -l » All the sudo commands the current user can run 
+sudo su - » Switch user to root
+sudo vi » open any file as root
+sudo nano » open any file as root
+
+
+
+__Web Servers__
 * Nikto » Web Server assessment tool to locate vulnerabilities. 
 ```
 nikto -h [target ip][optional: port] » Default is port 80
