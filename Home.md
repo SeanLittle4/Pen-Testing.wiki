@@ -22,7 +22,28 @@ sudo vi » open any file as root
 sudo nano » open any file as root
 ```
 
-_Sdf_
+__Scripts to find world writable directories/files__
+* World writable directories:
+```
+find / \( -wholename '/home/homedir*' -prune \) -o \( -type d -perm -0002 \) -exec ls -ld '{}' ';' 2>/dev/null | grep -v root
+```
+* World writable directories for root:
+```
+find / \( -wholename ‘/home/homedir*’ -prune \) -o \( -type d -perm -0002 \) -exec ls -ld ‘{}’ ‘;’ 2>/dev/null | grep root
+```
+* World writable files:
+```
+find / \( -wholename ‘/home/homedir/*’ -prune -o -wholename ‘/proc/*’ -prune \) -o \( -type f -perm -0002 \) -exec ls -l ‘{}’ ‘;’ 2>/dev/null
+```
+* Find world writable files in /etc:
+```
+find /etc -perm -2 -type f 2>/dev/null
+```
+* And the following command searches for world writable directories:
+```
+find / -writable -type d 2>/dev/null
+```
+
 __Web Servers__
 * Nikto » Web Server assessment tool to locate vulnerabilities. 
 ```
