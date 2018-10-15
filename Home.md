@@ -22,7 +22,7 @@ sudo vi » open any file as root
 sudo nano » open any file as root
 ```
 
-
+_Sdf_
 __Web Servers__
 * Nikto » Web Server assessment tool to locate vulnerabilities. 
 ```
