@@ -31,10 +31,6 @@ find / \( -wholename '/home/homedir*' -prune \) -o \( -type d -perm -0002 \) -ex
 ```
 find / \( -wholename ‘/home/homedir*’ -prune \) -o \( -type d -perm -0002 \) -exec ls -ld ‘{}’ ‘;’ 2>/dev/null | grep root
 ```
-* World writable files:
-```
-find / \( -wholename ‘/home/homedir/*’ -prune -o -wholename ‘/proc/*’ -prune \) -o \( -type f -perm -0002 \) -exec ls -l ‘{}’ ‘;’ 2>/dev/null
-```
 * Find world writable files in /etc:
 ```
 find /etc -perm -2 -type f 2>/dev/null
