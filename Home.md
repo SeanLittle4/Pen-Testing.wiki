@@ -1,7 +1,15 @@
 __Local Enumeration on Target Machine__
 ```
- id
- whoami
+php -v » PHP version
+Python -V » Python version
+Perl -v » Perl version
+ls /usr/bin » contents of /usr/bin
+uname -a » System information on Linux
+dir C:\"Program Files"  » Directory contents Windows Program Files folder 
+systeminfo » System info on Windows
+id » Current user Linux
+whoami » Current user Windows
+pwd » Print Working Directory
 ```
 * LinEnum script
 * Look for world writable scripts, directories, chron jobs, SUID files you can modify,
