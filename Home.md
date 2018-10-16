@@ -1,8 +1,8 @@
 __Local Enumeration on Target Machine__
 ```sh
 php -v » PHP version
-Python -V » Python version
-Perl -v » Perl version
+python -V » Python version
+perl -v » Perl version
 ls /usr/bin » contents of /usr/bin
 uname -a » System information on Linux
 dir C:\"Program Files"  » Directory contents Windows Program Files folder 
