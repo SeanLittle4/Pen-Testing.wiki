@@ -1,6 +1,6 @@
 __Local Enumeration on Target Machine__
-
-```php -v » PHP version
+```sh
+php -v » PHP version
 Python -V » Python version
 Perl -v » Perl version
 ls /usr/bin » contents of /usr/bin
