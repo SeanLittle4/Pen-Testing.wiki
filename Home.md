@@ -112,7 +112,7 @@ __Meterpreter__
 
 __nmap__  - used for host discovery on local network
 ```sh
-nmap  -sn [ip network] » Host discovery ping scan
+nmap  -sn [ip network/CIDR] » Host discovery ping scan
 nmap -sT [target host] » TCP connect scan
 nmap -sS [target host] » TCP SYN scan
 nmap -sU [target host] » UDP port scan
