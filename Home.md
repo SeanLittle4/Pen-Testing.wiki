@@ -1,3 +1,12 @@
+__Password Cracking__
+* John the ripper
+```sh
+john -h
+ex.
+john --wordlist [FILE- ex. hash.txt] --format=Raw-S
+```
+
+
 __Local Enumeration on Target Machine__
 ```sh
 php -v » PHP version
