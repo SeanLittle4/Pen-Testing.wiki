@@ -142,7 +142,7 @@ __For SMB exploits (ports 135, 139, 445):__
 *  nmap -vv -Pn --script smb-vuln* [target ip] » returns known vulnerabilities with system
 *  Search metasploit for scripts for those vulnerabilities
 *  Add payloads » use show payloads in metasploit, reverse tcp shell is most reliable
-*  Connect with smbclient (need to escape \)
+*  Connect with smbclient (need to escape \\)
 ```
 smbclient \\\\[ip]\\folder (usually share)
 ```
