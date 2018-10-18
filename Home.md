@@ -3,7 +3,7 @@ __Password Cracking__
 ```sh
 john -h
 ex.
-john --wordlist [FILE- ex. hash.txt] --format=Raw-S
+john --wordlist=FILE pword.txt
 ```
 
 
