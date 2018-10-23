@@ -57,13 +57,16 @@ nikto -h [target ip][optional: port] » Default is port 80
 * Joomla, Wordpress, and other web dev apps often hold credentials in plain text in php files such as configuration.php
 
 __Spawning TTY Shell__
-```python
-python -c 'import pty; pty.spawn("/bin/sh")'
-```
-```
-echo os.system('/bin/bash')
 ```sh
-/bin/sh -i    (<-- supposed to be lowercase)
+python -c 'import pty; pty.spawn("/bin/sh")'
+echo os.system('/bin/bash')
+/bin/sh -i  
+perl —e 'exec "/bin/sh";'
+perl: exec "/bin/sh";
+ruby: exec "/bin/sh"
+lua: os.execute('/bin/sh')
+From within nmap -> !sh
+From within vi -> :!bash
 ```
 
 
