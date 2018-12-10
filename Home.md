@@ -1,8 +1,8 @@
 __CMS Scanners__
 ```sh
-droopscan -> Drupal
-WPscan -> Wordpress
-```sh
+droopscan >> Drupal
+WPscan >> Wordpress
+```
 
 __Password Cracking__
 * John the ripper
