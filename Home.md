@@ -21,6 +21,13 @@ john --wordlist= pword.txt
 
 
 __Local Enumeration on Target Machine__
+Windows
+```sh
+PowerUp.ps1
+```
+
+Linux
+
 ```sh
 php -v » PHP version
 python -V » Python version
