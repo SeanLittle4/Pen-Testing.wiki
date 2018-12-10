@@ -1,9 +1,14 @@
 __CMS Info__
 ```sh
 Drupal
-
-\t     droopescan >> Drupal
-WPscan >> Wordpress
+   Default files:
+   >> CHANGELOG.txt
+   Scanning
+   >> droopescan
+Wordpress
+   Default files:
+   >> wp-config.php
+   >> wp-admin (DIR)
 ```
 
 __Password Cracking__
