@@ -1,7 +1,8 @@
 __CMS Info__
 ```sh
 Drupal
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;droopescan >> Drupal
+
+\t     droopescan >> Drupal
 WPscan >> Wordpress
 ```
 
