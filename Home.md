@@ -1,6 +1,6 @@
 __CMS Scanners__
 ```sh
-droopscan >> Drupal
+droopescan >> Drupal
 WPscan >> Wordpress
 ```
 
