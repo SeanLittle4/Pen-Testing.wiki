@@ -185,7 +185,7 @@ __Meterpreter__
 
 __nmap__  - used for host discovery on local network
 ```sh
-nmap -sC -sV -oA nmap [target host] » IPPsec's preferred flags for scanning
+nmap -sC -sV -oA nmap [target host] » IPPsec preferred flags for scanning
 nmap  -sn [ip network/CIDR] » Host discovery ping scan
 nmap -sT [target host] » TCP connect scan
 nmap -sS [target host] » TCP SYN scan
