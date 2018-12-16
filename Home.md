@@ -26,6 +26,7 @@ john --wordlist= pword.txt
 
 
 __Local Enumeration on Target Machine__
+
 Windows
 ```sh
 PowerUp.ps1
