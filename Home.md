@@ -1,4 +1,7 @@
-
+__Tools MISC__
+```
+Burp Suite tricks: Watch ippsec popcorn
+```
 __Exfiltration__
 ```
 wget
