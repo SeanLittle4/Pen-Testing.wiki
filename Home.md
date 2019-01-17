@@ -1,5 +1,6 @@
 __Tools MISC__
 ```
+gobuster as go to directory enumeration
 Burp Suite tricks: Watch ippsec popcorn
 ```
 __Privilege Escalation__
