@@ -2,6 +2,11 @@ __Tools MISC__
 ```
 Burp Suite tricks: Watch ippsec popcorn
 ```
+__Privilege Escalation__
+```
+motd PAM - Verify PAM version with dpkg -l
+```
+
 __Exfiltration__
 ```
 wget
