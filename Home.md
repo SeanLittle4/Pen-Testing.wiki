@@ -1,3 +1,8 @@
+__MySQL__
+```
+Authentication Bypass - https://www.exploit-db.com/exploits/19092
+```
+
 __Tools MISC__
 ```
 gobuster as go to directory enumeration
