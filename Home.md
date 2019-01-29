@@ -245,9 +245,10 @@ __SMB (ports 135, 139, 445)__
 *  Add payloads » use show payloads in metasploit, reverse tcp shell is most reliable
 *  Connect with smbclient (need to escape \\)
 
-__Heartblead__
+__Heartbleed__
 * Older versions of Ubuntu and Apache servers are vulnerable
 * can check with nmap --script vuln [ip] or ssylyze --heartbleed [ip]
+* Usable exploit "heartbleed.py" at https://gist.github.com/eelsivart/10174134
 ```
 smbclient \\\\[ip]\\folder (usually share)
 ```
