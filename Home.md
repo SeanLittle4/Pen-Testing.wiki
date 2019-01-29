@@ -1,4 +1,4 @@
-#MySQL#
+# MySQL
 ```
 Authentication Bypass - https://www.exploit-db.com/exploits/19092
 ```
