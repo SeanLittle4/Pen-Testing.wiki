@@ -5,8 +5,9 @@ Authentication Bypass - https://www.exploit-db.com/exploits/19092
 
 __Tools MISC__
 
-*gobuster* - as go to directory enumeration/n
-*Burp Suit* - Burp Suite tricks: Watch ippsec popcorn
+*gobuster* - as go to directory enumeration
+
+*BurpSuite* - Burp Suite tricks: Watch ippsec popcorn
 *nmap* - to run vulnerability scan, "nmap --script vuln [ip]"
 
 
