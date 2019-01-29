@@ -4,12 +4,12 @@ Authentication Bypass - https://www.exploit-db.com/exploits/19092
 ```
 
 __Tools MISC__
-```
+
 gobuster - as go to directory enumeration
 *Burp Suit* - Burp Suite tricks: Watch ippsec popcorn
 *nmap* - to run vulnerability scan, "nmap --script vuln [ip]"
 
-```
+
 __Privilege Escalation__
 ```
 motd PAM - Verify PAM version with dpkg -l
