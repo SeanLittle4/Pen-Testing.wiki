@@ -1,9 +1,9 @@
-# MySQL
+## MySQL
 ```
 Authentication Bypass - https://www.exploit-db.com/exploits/19092
 ```
 
-__Tools MISC__
+## Tools MISC
 
 *gobuster* - as go to directory enumeration
 
