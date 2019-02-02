@@ -238,6 +238,12 @@ nmap --script=[scriptname] [target host] » executes scripts
 nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities based on key words
 ```
 ## Exploits/Bugs/Vulns
+__Dirty Cow__
+* https://dirtycow.ninja
+* Linux 2.x.x -> 4.x.x
+* Example usage at ippsec Valentine video (https://www.youtube.com/watch?v=XYXNvemgJUo)
+* When using the exploit, give it around 30 seconds to run and then enter ctrl+c, it looks like it hangs but it has already changed the root password.
+
 __SMB (ports 135, 139, 445)__
 *  enum4linux [target host] » Enumeration
 *  nmap -vv -Pn --script smb-vuln* [target ip] » returns known vulnerabilities with system
