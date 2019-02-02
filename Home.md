@@ -41,14 +41,13 @@ nikto -h [target ip][optional: port] » Default is port 80
 * Joomla, Wordpress, and other web dev apps often hold credentials in plain text in php files such as configuration.php
 
 * Drupal
-   Default files:
-   * CHANGELOG.txt
-   Scanning
+   * Default files: CHANGELOG.txt
    * droopescan
 * Wordpress
    Default files:
    * wp-config.php
    * wp-admin (DIR)
+   * wpscan
 
 
 ## Password Cracking
