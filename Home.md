@@ -47,7 +47,7 @@ nikto -h [target ip][optional: port] » Default is port 80
    > droopescan
 * Wordpress
    Default files:
-   > wp-config.php
+   ** wp-config.php
    > wp-admin (DIR)
 
 
