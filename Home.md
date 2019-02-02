@@ -42,13 +42,13 @@ nikto -h [target ip][optional: port] » Default is port 80
 
 * Drupal
    Default files:
-   > CHANGELOG.txt
+   * CHANGELOG.txt
    Scanning
-   > droopescan
+   * droopescan
 * Wordpress
    Default files:
-   ** wp-config.php
-   > wp-admin (DIR)
+   * wp-config.php
+   * wp-admin (DIR)
 
 
 ## Password Cracking
