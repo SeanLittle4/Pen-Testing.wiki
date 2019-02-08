@@ -1,3 +1,9 @@
+## smtp (Port 25)
+* During enumeration, look for Hello: 
+|     220 Mail Service ready
+|     EHLO Invalid domain address.
+to verify it is behaving like an smtp server
+
 ## MySQL
 ```
 Authentication Bypass - https://www.exploit-db.com/exploits/19092
