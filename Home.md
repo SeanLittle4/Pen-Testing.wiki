@@ -17,6 +17,8 @@ Authentication Bypass - https://www.exploit-db.com/exploits/19092
 
 *nmap* - to run vulnerability scan, "nmap --script vuln [ip]"
 
+*exiftool* - Read and write meta information in files
+
 
 
 ## Privilege Escalation
