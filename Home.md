@@ -3,6 +3,7 @@
 |     220 Mail Service ready
 |     EHLO Invalid domain address.
 to verify it is behaving like an smtp server
+* View commands and syntax http://www.samlogic.net/articles/smtp-commands-reference.htm
 
 ## MySQL
 ```
