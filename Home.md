@@ -19,8 +19,10 @@ to verify it is behaving like an smtp server
 
 *exiftool* - Read and write meta information in files
 
-*msfvenom* - To understand flags: https://github.com/rapid7/metasploit-framework/wiki/How-to-use-msfvenom ... also look at https://netsec.ws/?p=331 for examples
-
+*msfvenom* - 
+ * To understand flags: https://github.com/rapid7/metasploit-framework/wiki/How-to-use-msfvenom 
+ * also look at https://netsec.ws/?p=331 for examples
+ * When using netcat, need Inline reverse shell (/shell_reverse_tcp as opposed to the stager /shell/reverse_tcp)
 
 
 ## Privilege Escalation
