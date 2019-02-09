@@ -78,7 +78,7 @@ john --wordlist= pword.txt
 PowerUp.ps1
 ```
 
-# Linux
+### Linux
 
 ```sh
 php -v » PHP version
