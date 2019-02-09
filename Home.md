@@ -20,12 +20,14 @@ Authentication Bypass - https://www.exploit-db.com/exploits/19092
 
 *exiftool* - Read and write meta information in files
 
+*msfvenom* - https://github.com/rapid7/metasploit-framework/wiki/How-to-use-msfvenom
+
 
 
 ## Privilege Escalation
-```
+`
 motd PAM - Verify PAM version with dpkg -l
-```
+`
 
 ## Exfiltration
 ```
