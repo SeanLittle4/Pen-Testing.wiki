@@ -73,7 +73,7 @@ john --wordlist= pword.txt
 
 ## Local Enumeration on Target Machine
 
-* Windows
+### Windows
 ```sh
 PowerUp.ps1
 ```
