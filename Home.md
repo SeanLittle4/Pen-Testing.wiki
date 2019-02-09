@@ -73,7 +73,7 @@ john --wordlist= pword.txt
 
 ## Local Enumeration on Target Machine
 
-Windows
+* Windows
 ```sh
 PowerUp.ps1
 ```
@@ -122,17 +122,15 @@ find / -writable -type d 2>/dev/null
 ```
 
 ## Spawning TTY Shell
-```
-python -c 'import pty; pty.spawn("/bin/sh")'
-echo os.system('/bin/bash')
-/bin/sh -i  
-perl —e 'exec "/bin/sh";'
-perl: exec "/bin/sh";
-ruby: exec "/bin/sh"
-lua: os.execute('/bin/sh')
-From within nmap -> !sh
-From within vi -> :!bash
-```
+* python -c 'import pty; pty.spawn("/bin/sh")'
+* echo os.system('/bin/bash')
+* /bin/sh -i  
+* perl —e 'exec "/bin/sh";'
+* perl: exec "/bin/sh";
+* ruby: exec "/bin/sh"
+* lua: os.execute('/bin/sh')
+* From within nmap -> !sh
+* From within vi -> :!bash
 
 ## PHP Web Shell
 ```php
@@ -193,10 +191,9 @@ p.waitFor()
 ```
 
 * Other shell resources
-```
-pentest monkey
-python-pty-shells
-```
+ * pentest monkey
+ * python-pty-shells
+
 ## Metasploit search tips
 * "search help"
 * Can use keywords. Ex: "search type:exploits"
