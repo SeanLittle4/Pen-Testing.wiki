@@ -6,9 +6,8 @@ to verify it is behaving like an smtp server
 * View commands and syntax http://www.samlogic.net/articles/smtp-commands-reference.htm
 
 ## MySQL
-```
-Authentication Bypass - https://www.exploit-db.com/exploits/19092
-```
+* Authentication Bypass - https://www.exploit-db.com/exploits/19092
+
 
 ## Tools MISC
 
