@@ -19,7 +19,7 @@ to verify it is behaving like an smtp server
 
 *exiftool* - Read and write meta information in files
 
-*msfvenom* - https://github.com/rapid7/metasploit-framework/wiki/How-to-use-msfvenom
+*msfvenom* - To understand flags: https://github.com/rapid7/metasploit-framework/wiki/How-to-use-msfvenom ... also look at https://netsec.ws/?p=331 for examples
 
 
 
