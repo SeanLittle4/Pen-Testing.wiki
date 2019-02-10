@@ -26,16 +26,6 @@ to verify it is behaving like an smtp server
 
 *cadaver* - Command-line WebDAV client for linux
 
-
-## Privilege Escalation
-
-### Windows
-* Use accesschk to determine if you have read/write access to services (accesschk2 /accepteula -uwcqv "Authenticated Users" *)
-
-### Linux
-* Check motd PAM - Verify PAM version with dpkg -l
-
-
 ## Exfiltration
 ```
 wget
@@ -78,7 +68,7 @@ john --wordlist= pword.txt
 ```
 
 
-## Local Enumeration on Target Machine
+## Local Enumeration and Privilege Escalation## Privilege Escalation
 
 ### Windows
 ```sh
@@ -90,6 +80,8 @@ net localgroups
 systeminfo
 ```
 * Sysinternals
+* Use accesschk to determine if you have read/write access to services (accesschk2 /accepteula -uwcqv "Authenticated Users" *)
+
 
 ### Linux
 
@@ -115,6 +107,7 @@ sudo su - » Switch user to root
 sudo vi » open any file as root
 sudo nano » open any file as root
 ```
+* Check motd PAM - Verify PAM version with dpkg -l
 
 ## Scripts to find world writable directories/files 
 * World writable directories:
