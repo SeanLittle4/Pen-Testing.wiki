@@ -83,7 +83,13 @@ john --wordlist= pword.txt
 ### Windows
 ```sh
 PowerUp.ps1
+sc qc
+netstat -ano
+net user
+net localgroups
+systeminfo
 ```
+* Sysinternals
 
 ### Linux
 
