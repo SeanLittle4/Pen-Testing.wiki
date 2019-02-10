@@ -26,9 +26,13 @@ to verify it is behaving like an smtp server
 
 
 ## Privilege Escalation
-`
-motd PAM - Verify PAM version with dpkg -l
-`
+
+### Windows
+* Use accesschk to determine if you have read/write access to services (accesschk2 /accepteula -uwcqv "Authenticated Users" /*)
+
+### Linux
+* Check motd PAM - Verify PAM version with dpkg -l
+
 
 ## Exfiltration
 ```
