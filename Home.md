@@ -26,6 +26,8 @@ to verify it is behaving like an smtp server
 
 *cadaver* - Command-line WebDAV client for linux
 
+*thunderbird* - Mozzila email client
+
 ## Exfiltration
 ```
 wget
