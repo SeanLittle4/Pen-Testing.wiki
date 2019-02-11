@@ -111,9 +111,9 @@ sudo nano » open any file as root
 ```
 * Check motd PAM - Verify PAM version with dpkg -l
 * Escape rbash (must have ssh credentials first)
-`sh
+```sh
 ssh [user]@[ip] -t bash --noprofile
-`
+```
 
 ## Scripts to find world writable directories/files 
 * World writable directories:
