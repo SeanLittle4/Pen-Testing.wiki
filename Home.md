@@ -82,7 +82,7 @@ net localgroups
 systeminfo
 ```
 * Sysinternals
-* Use accesschk to determine if you have read/write access to services (accesschk2 /accepteula -uwcqv "Authenticated Users" *)
+* Use accesschk to determine if you have read/write access to services (accesschk.exe /accepteula -uwcqv "Authenticated Users" *)
 
 
 ### Linux
