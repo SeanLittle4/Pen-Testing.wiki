@@ -83,6 +83,7 @@ systeminfo
 ```
 * Sysinternals
 * Use accesschk to determine if you have read/write access to services (accesschk.exe /accepteula -uwcqv "Authenticated Users" *)
+* Look for "secure strings" which can be converted back to plaintext with PowerShell functions.
 
 
 ### Linux
