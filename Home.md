@@ -75,6 +75,7 @@ john --wordlist= pword.txt
 ## Local Enumeration and Privilege Escalation## Privilege Escalation
 
 ### Windows
+* http://www.fuzzysecurity.com/tutorials/16.html
 ```sh
 PowerUp.ps1
 sc qc
