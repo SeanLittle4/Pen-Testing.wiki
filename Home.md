@@ -283,6 +283,11 @@ nmap --script=[scriptname] [target host] » executes scripts
 nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities based on key words
 ```
 ## Exploits/Bugs/Vulns
+__ShellShock__
+* https://blog.cloudflare.com/inside-shellshock/
+* Exploits vulnerable Bash shell through http request
+* TODO
+
 __Dirty Cow__
 * https://dirtycow.ninja
 * Linux 2.x.x -> 4.x.x
