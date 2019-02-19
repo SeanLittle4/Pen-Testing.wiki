@@ -275,15 +275,6 @@ __Dirty Cow__
 * Example usage at ippsec Valentine video (https://www.youtube.com/watch?v=XYXNvemgJUo)
 * When using the exploit, give it around 30 seconds to run and then enter ctrl+c, it looks like it hangs but it has already changed the root password.
 
-__SMB (ports 135, 139, 445)__
-* enum4linux [target host] » Enumeration
-* nmap -vv -Pn --script smb-vuln* [target ip] » returns known vulnerabilities with system
-* Search metasploit for scripts for those vulnerabilities
-* Add payloads » use show payloads in metasploit, reverse tcp shell is most reliable
-* Connect with smbclient (need to escape \\)
-* smbclient \\\\[ip]\\folder (usually share)
-* Fingerprint SMB with smbclient -L [ip]
-
 __Heartbleed__
 * Older versions of Ubuntu and Apache servers are vulnerable
 * can check with nmap --script vuln [ip] or ssylyze --heartbleed [ip]
