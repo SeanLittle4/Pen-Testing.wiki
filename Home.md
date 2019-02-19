@@ -132,8 +132,8 @@ sudo nano » open any file as root
 ssh [user]@[ip] -t bash --noprofile
 ```
 __Search for SUID and SGID__
-find / -perm -g=s -type f 2>/dev/null    # SGID (chmod 2000) - run as the group, not the user who started it.
-find / -perm -u=s -type f 2>/dev/null    # SUID (chmod 4000) - run as the owner, not the user who started it.
+* find / -perm -g=s -type f 2>/dev/null    # SGID (chmod 2000) - run as the group, not the user who started it.
+* find / -perm -u=s -type f 2>/dev/null    # SUID (chmod 4000) - run as the owner, not the user who started it.
 
 __Scripts to find world writable directories/files__ 
 * World writable directories:
