@@ -15,7 +15,13 @@
 to verify it is behaving like an smtp server
 * View commands and syntax http://www.samlogic.net/articles/smtp-commands-reference.htm
 
-## MySQL
+
+##MSSQL (port 1433)
+* nmap scripts - I.e. https://nmap.org/nsedoc/scripts/ms-sql-xp-cmdshell.html
+* xp_cmdshell - powerful extended procedure used to run the command line from MSSQL
+* mssqlclient.py
+
+## MySQL (port 3306)
 * Authentication Bypass - https://www.exploit-db.com/exploits/19092
 
 
