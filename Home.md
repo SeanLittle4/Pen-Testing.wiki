@@ -304,7 +304,8 @@ nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities
 __ShellShock__
 * https://blog.cloudflare.com/inside-shellshock/
 * Exploits vulnerable Bash shell through http request
-* TODO
+* Need to find a hosted bash script, can enumerate through gobuster. Often in /cgi-bin/
+* nmap -sV -p80 --script http-shellshock --script-args uri=/cgi-bin/,cmd=ls <target>
 
 __Dirty Cow__
 * https://dirtycow.ninja
