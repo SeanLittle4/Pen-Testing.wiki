@@ -303,6 +303,7 @@ nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities
 ## Exploits/Bugs/Vulns
 __ShellShock__
 * https://blog.cloudflare.com/inside-shellshock/
+* versions of Bash prior to September 2014. Can enumerate when box was patched through Apache or distro versions
 * Exploits vulnerable Bash shell through http request
 * Need to find a hosted bash script, can enumerate through gobuster. Often in /cgi-bin/
 * nmap -sV -p80 --script http-shellshock --script-args uri=/cgi-bin/,cmd=ls "target" (may need to edit the script, check out ippsec shocker video)
