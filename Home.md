@@ -303,6 +303,9 @@ nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities
 ```
 ## Exploits/Bugs/Vulns
 __ShellShock__
+* () { :; }; /bin/bash
+* Sometimes output is not shown, good way to check for vulnerability is using the sleep command and measuring response time
+* Apache servers need a blank "echo" before the command in order for it to read properly
 * https://blog.cloudflare.com/inside-shellshock/
 * versions of Bash prior to September 2014. Can enumerate when box was patched through Apache or distro versions
 * Exploits vulnerable Bash shell through http request
