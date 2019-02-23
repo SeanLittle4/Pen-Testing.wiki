@@ -37,6 +37,7 @@ sudo -l » All the sudo commands the current user can run
 sudo su - » Switch user to root
 sudo vi » open any file as root
 sudo nano » open any file as root
+sudo nmap --interactive » Opens nmap in interactive mode and then type !sh to drop to root shell
 ```
 * Check motd PAM - Verify PAM version with dpkg -l
 * Escape rbash (must have ssh credentials first)
