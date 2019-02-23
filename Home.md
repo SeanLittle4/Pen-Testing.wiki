@@ -305,7 +305,7 @@ __ShellShock__
 * https://blog.cloudflare.com/inside-shellshock/
 * Exploits vulnerable Bash shell through http request
 * Need to find a hosted bash script, can enumerate through gobuster. Often in /cgi-bin/
-* nmap -sV -p80 --script http-shellshock --script-args uri=/cgi-bin/,cmd=ls <target>
+* nmap -sV -p80 --script http-shellshock --script-args uri=/cgi-bin/,cmd=ls <target> (may need to edit the script, check out ippsec shocker video)
 
 __Dirty Cow__
 * https://dirtycow.ninja
