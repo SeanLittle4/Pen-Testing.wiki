@@ -207,6 +207,8 @@ to verify it is behaving like an smtp server
 
 *smbclient* - ftp like smb client
 
+*mssqlclient.py* - script to remotely connect to MSSQL server 
+
 ## Infiltration/Exfiltration
 ```
 wget
