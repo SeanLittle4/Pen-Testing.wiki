@@ -257,7 +257,7 @@ dav:/> copy shell.asp.txt shell.asp;.txt # alternative to `copy` is `move`
 ```sh
 john -h
 ex.
-john --wordlist= pword.txt
+john hash_file --wordlist=rockyou.txt
 ```
 
 ## Metasploit search tips
