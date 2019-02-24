@@ -200,6 +200,8 @@ to verify it is behaving like an smtp server
  * also look at https://netsec.ws/?p=331 for examples
  * When using netcat, need Inline reverse shell (/shell_reverse_tcp as opposed to the stager /shell/reverse_tcp)
 
+*ps1encode.rb* - similar to msfvenom, use with eternalblue
+
 *cadaver* - Command-line WebDAV client for linux
 
 *thunderbird* - Mozzila email client
