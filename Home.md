@@ -245,6 +245,11 @@ dav:/> put shell.asp.txt
 dav:/> copy shell.asp.txt shell.asp;.txt # alternative to `copy` is `move`
 ```
   
+* Webmin
+  * not really a CMS, but it is a web based interface for Unix system administration
+  * port 10000
+  * Webmin < 1.290 / Usermin < 1.220 - Arbitrary File Disclosure (Perl)
+     * https://www.exploit-db.com/exploits/2017
 
 
 ## Password Cracking
