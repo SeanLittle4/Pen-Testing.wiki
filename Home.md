@@ -63,7 +63,8 @@ systeminfo
 * Sysinternals
 * Use accesschk to determine if you have read/write access to services (accesschk.exe /accepteula -uwcqv "Authenticated Users" *)
 * Look for "secure strings" which can be converted back to plaintext with PowerShell functions (HTB "reel" video).
-
+* System info on Windows 7 is in C:\Windows\System32\license.rtf
+* System info on Windows XP is in C:\Windows\System32\eula.txt
 
 ### Linux
 * https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
