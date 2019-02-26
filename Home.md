@@ -310,6 +310,13 @@ nmap --script=[scriptname] [target host] » executes scripts
 nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities based on key words
 ```
 ## Exploits/Bugs/Vulns
+__Buffer Overflows__
+* Watch Cyber Mentor videos
+* Create unique pattern /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l [bytes]
+* Once you have fuzzed the application with the patter, copy the value of EIP. Paste it in the following script:
+/usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l [bytes] -q [EIP value - I.E. 386F4337]
+
+
 __ShellShock__
 * () { :; }; /bin/bash
 * Sometimes output is not shown, good way to check for vulnerability is using the sleep command and measuring response time
