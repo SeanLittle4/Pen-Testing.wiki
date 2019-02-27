@@ -75,6 +75,7 @@ python -V » Python version
 perl -v » Perl version
 ls /usr/bin » contents of /usr/bin
 uname -a » System information on Linux
+uname -m » Architecture - Is it 64 bit or 32 bit?
 dir C:\"Program Files"  » Directory contents Windows Program Files folder 
 systeminfo » System info on Windows
 id » Current user Linux
