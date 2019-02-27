@@ -361,3 +361,7 @@ __Heartbleed__
 * If you have access to some file server, check permission on every file, see if you can upload or download
 * For windows, check every smb share for permissions. See if you can upload nc.exe
 * Once on the system, go through local priv esc steps
+
+
+This guy has a good blog
+https://blog.propriacausa.de/wp-content/uploads/2016/07/oscp_notes.html
