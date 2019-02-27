@@ -351,3 +351,11 @@ __Heartbleed__
 
 * Linux uses "magic bytes", which are the first few bytes in a file, to determine the file type. Useful for changing the mime type
 * Linux file system explained https://www.thegeekstuff.com/2010/09/linux-file-system-structure/
+
+## TTPs
+* Enumerate all ports, udp and tcp
+* Search for exploits on all ports from most familiar to least familiar (or low to high number)
+* run vulnerability scripts against all ports
+* If you have access to some file server, check permission on every file, see if you can upload or download
+* For windows, check every smb share for permissions
+* Once on the system, go through local priv esc steps
