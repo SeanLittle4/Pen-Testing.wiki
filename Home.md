@@ -214,6 +214,8 @@ to verify it is behaving like an smtp server
 
 *mssqlclient.py* - script to remotely connect to MSSQL server 
 
+*sqlmap* - Test a site for SQL injection vulnerabilities. Recommended to capture a POST or GET request and let sqlmap parse it for you https://sneakerhax.com/tool-tips-sqlmap-with-post-requests/
+
 ## Infiltration/Exfiltration
 ```
 wget
