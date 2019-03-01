@@ -221,7 +221,7 @@ to verify it is behaving like an smtp server
 
 *sqlmap* - Test a site for SQL injection vulnerabilities. Recommended to capture a POST or GET request and let sqlmap parse it for you https://sneakerhax.com/tool-tips-sqlmap-with-post-requests/
 
-*nishang* - folder for powershell reverse shell scripts. (HTP tally and other videos
+*nishang* - folder for powershell reverse shell scripts. (HTP tally and other videos)
 
 ## Infiltration/Exfiltration
 * wget
