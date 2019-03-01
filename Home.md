@@ -53,7 +53,7 @@ p.waitFor()
 ### Windows
 * http://www.fuzzysecurity.com/tutorials/16.html
 ```sh
-PowerUp.ps1 (watch Tally video)
+PowerUp.ps1 - Windows privesc powershell script (watch Tally video)
 sc qc
 netstat -ano (-b option requires admin privileges, but you can compare PIDs from netstat and tasklist. Also with this look for ports that are open that did not appear on the nmap scan) 
 tasklist
@@ -66,6 +66,7 @@ systeminfo
 * Look for "secure strings" which can be converted back to plaintext with PowerShell functions (HTB "reel" video).
 * System info on Windows 7 is in C:\Windows\System32\license.rtf
 * System info on Windows XP is in C:\Windows\System32\eula.txt
+* Modify tokens - Use rotten potato (HTB tally)
 
 ### Linux
 * https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
@@ -212,6 +213,8 @@ to verify it is behaving like an smtp server
 *enum4linux* - smb enumeration script
 
 *smbclient* - ftp like smb client
+
+*ftp* - connect to ftp server. Can be in ASCII mode or binary mode. binary mode good for uploading binaries
 
 *mount* - Mount an smb share (Ex from HTP Tally: mount -t cifs -o username=Finance //10.10.10.59/ACCT /mnt/smb)
 
@@ -370,6 +373,7 @@ __Heartbleed__
 * If you have access to some file server, check permission on every file, see if you can upload or download
 * For windows, check every smb share for permissions. See if you can upload nc.exe
 * Once on the system, go through local priv esc steps
+* Once you have a cmd.exe shell on Windows, try to get a powershell shell. You can then run PowerUp.ps1
 
 
 This guy has a good blog
