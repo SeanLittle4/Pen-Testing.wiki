@@ -380,6 +380,7 @@ __Heartbleed__
 * For windows, check every smb share for permissions. See if you can upload nc.exe
 * Once on the system, go through local priv esc steps
 * Once you have a cmd.exe shell on Windows, try to get a powershell shell. You can then run PowerUp.ps1
+* For webservers, check /cgi-bin/, gobuster doesn't always get it
 
 
 This guy has a good blog
