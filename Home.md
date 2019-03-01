@@ -268,7 +268,13 @@ dav:/> copy shell.asp.txt shell.asp;.txt # alternative to `copy` is `move`
   * port 10000
   * Webmin < 1.290 / Usermin < 1.220 - Arbitrary File Disclosure (Perl)
      * https://www.exploit-db.com/exploits/2017
-
+* ColdFusion
+  * Created by Adobe, it has evolved from a CMS to its own scripting language
+  * Based on java (so it can run java scripts)
+  * LFI at https://www.exploit-db.com/exploits/14641
+  * Can set scheduled tasks to upload files from your own server. (HTP Arctic, OSCP MIKE)
+  * Files typically listed under /CFIDE and /cfdocs (/CFIDE/administrator)
+  * Seclists has its own ColdFusion directory fuzz list
 
 ## Password Cracking
 * John the ripper
