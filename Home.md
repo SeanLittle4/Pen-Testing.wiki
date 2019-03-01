@@ -191,6 +191,8 @@ to verify it is behaving like an smtp server
 
 ## Tools MISC
 
+*nc* - TCP swiss army knife. Check verions, openbsd does not support -e, thus you can't send a command
+
 *gobuster* - as go to directory enumeration
 
 *BurpSuite* - Burp Suite tricks: Watch ippsec popcorn
