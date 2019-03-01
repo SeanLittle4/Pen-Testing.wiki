@@ -53,7 +53,7 @@ p.waitFor()
 ### Windows
 * http://www.fuzzysecurity.com/tutorials/16.html
 ```sh
-PowerUp.ps1
+PowerUp.ps1 (watch Tally video)
 sc qc
 netstat -ano (-b option requires admin privileges, but you can compare PIDs from netstat and tasklist. Also with this look for ports that are open that did not appear on the nmap scan) 
 tasklist
