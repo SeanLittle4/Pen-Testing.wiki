@@ -245,7 +245,8 @@ nikto -h [target ip][optional: port] » Default is port 80
 * Microsoft IIS
   * Hosted files stored in c:\Inetpub\wwwroot
   * use cadaver to check for WebDav
-  * Upload .asp reverse shell. If filtering for .asp uploads, do: 
+  * Typically runs .asp and .aspx files
+  * Upload .asp or .aspx reverse shell. If filtering for .asp uploads, try: (< IIS 6.0)
 ```sh
 cadaver <target>
 dav:/> put shell.asp.txt
