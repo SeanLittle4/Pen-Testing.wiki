@@ -386,6 +386,7 @@ __Heartbleed__
 * Once on the system, go through local priv esc steps
 * Once you have a cmd.exe shell on Windows, try to get a powershell shell. You can then run PowerUp.ps1
 * For webservers, check /cgi-bin/, gobuster doesn't always get it
+* Attempt to reuse passwords
 
 
 This guy has a good blog
