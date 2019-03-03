@@ -343,7 +343,7 @@ __Buffer Overflows__
 * Once you have fuzzed the application with the pattern, copy the value of EIP. Paste it in the following script:
 /usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l [bytes] -q [EIP value - I.E. 386F4337]
 * List of all possible chars in exploit (badchars fuzzing): https://bulbsecurity.com/finding-bad-characters-with-immunity-debugger-and-mona-py/
-* Find modules and dlls that have "jmp esp" with !mona modules
+* Find modules and dlls that have "jmp esp" with !mona modules - (make sure this address is written in little endian in the payload)
 
 
 __ShellShock__
