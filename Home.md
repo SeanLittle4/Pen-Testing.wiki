@@ -340,9 +340,10 @@ nmap -vv -Pn --script [key words] [target ip] - scans target for vulnerabilities
 __Buffer Overflows__
 * Watch Cyber Mentor videos
 * Create unique pattern /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l [bytes]
-* Once you have fuzzed the application with the patter, copy the value of EIP. Paste it in the following script:
+* Once you have fuzzed the application with the pattern, copy the value of EIP. Paste it in the following script:
 /usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l [bytes] -q [EIP value - I.E. 386F4337]
 * List of all possible chars in exploit (badchars fuzzing): https://bulbsecurity.com/finding-bad-characters-with-immunity-debugger-and-mona-py/
+* Find modules and dlls that have "jmp esp" with !mona modules
 
 
 __ShellShock__
