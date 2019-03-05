@@ -66,6 +66,7 @@ systeminfo
 * Look for "secure strings" which can be converted back to plaintext with PowerShell functions (HTB "reel" video).
 * System info on Windows 7 is in C:\Windows\System32\license.rtf
 * System info on Windows XP is in C:\Windows\System32\eula.txt
+* dir C:\"Program Files"  » Directory contents Windows Program Files folder
 * Modify tokens - Use rotten potato (HTB tally)
 
 ### Linux
@@ -77,7 +78,8 @@ perl -v » Perl version
 ls /usr/bin » contents of /usr/bin
 uname -a » System information on Linux
 uname -m » Architecture - Is it 64 bit or 32 bit?
-dir C:\"Program Files"  » Directory contents Windows Program Files folder 
+ps aux » See what services are running as root
+ps -ef » See what services are running as root
 systeminfo » System info on Windows
 id » Current user Linux
 whoami » Current user Windows
@@ -187,6 +189,7 @@ to verify it is behaving like an smtp server
 
 ## MySQL (port 3306)
 * Authentication Bypass - https://www.exploit-db.com/exploits/19092
+* If MySQL is running as root, you can execute system commands from a MySQL shell.
 
 
 ## Tools MISC
@@ -227,6 +230,8 @@ to verify it is behaving like an smtp server
 *sqlmap* - Test a site for SQL injection vulnerabilities. Recommended to capture a POST or GET request and let sqlmap parse it for you https://sneakerhax.com/tool-tips-sqlmap-with-post-requests/
 
 *nishang* - folder for powershell reverse shell scripts. (HTP tally and other videos)
+
+*cewl* - Create a word list from a webpage
 
 ## Infiltration/Exfiltration
 * wget
