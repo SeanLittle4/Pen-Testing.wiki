@@ -296,7 +296,7 @@ john hash_file --wordlist=/usr/share/wordlists/rockyou.txt
 ```
 * hydra
 ```sh
-hydra -l [username] -P [wordlist file] -s [port, if not standard] server service
+hydra -l [username] -P [wordlist file] -s [port, if not standard] [ip] server service
 ```
 
 ## Metasploit search tips
