@@ -233,6 +233,8 @@ to verify it is behaving like an smtp server
 
 *cewl* - Create a word list from a webpage
 
+*netdiscover* - an active/passive arp reconnaissance tool
+
 ## Infiltration/Exfiltration
 * wget
 * Windows powershell version of wget ex:
