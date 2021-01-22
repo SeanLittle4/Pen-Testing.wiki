@@ -104,6 +104,8 @@ ssh [user]@[ip] -t bash --noprofile
 __Search for SUID and SGID__
 * find / -perm -g=s -type f 2>/dev/null    # SGID (chmod 2000) - run as the group, not the user who started it.
 * find / -perm -u=s -type f 2>/dev/null    # SUID (chmod 4000) - run as the owner, not the user who started it.
+* Don't forget you can also run commands with the "find" binary, so if that has SUID bit set it is vulnerable
+* When exploiting SUID, use /bin/sh. /bin/bash will strip SUID.
 
 __Scripts to find world writable directories/files__ 
 * World writable directories:
