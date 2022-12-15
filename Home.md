@@ -70,7 +70,10 @@ systeminfo
 * Modify tokens - Use rotten potato (HTB tally)
 
 ### Linux
-* https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
+* Examples
+** https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
+* Wildcard hijacking
+** https://www.hackingarticles.in/exploiting-wildcard-for-privilege-escalation/
 ```sh
 php -v » PHP version
 python -V » Python version
