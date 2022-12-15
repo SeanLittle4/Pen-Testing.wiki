@@ -132,15 +132,26 @@ stty raw -echo
 export TERM=xterm
 ```
 ```sh
-* echo os.system('/bin/bash')
+echo os.system('/bin/bash')
 ```
 ```sh
 /bin/sh -i  
 ```
+* perl
+```sh
 perl -e 'exec "/bin/sh";'
-* perl: exec "/bin/sh";
-* ruby: exec "/bin/sh"
-* lua: os.execute('/bin/sh')
+```
+```sh
+exec "/bin/sh";
+```
+* ruby
+```sh
+exec "/bin/sh"
+```
+* lua
+```sh
+os.execute('/bin/sh')
+```
 * From within nmap -> !sh
 * From within vi -> :!bash
 
