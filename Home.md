@@ -126,10 +126,18 @@ find / -writable -type d 2>/dev/null
 ```
 
 ## Spawning TTY Shell
-* python -c 'import pty; pty.spawn("/bin/sh")'
+```sh
+python -c 'import pty; pty.spawn("/bin/sh")'
+stty raw -echo
+export TERM=xterm
+```
+```sh
 * echo os.system('/bin/bash')
-* /bin/sh -i  
-* perl -e 'exec "/bin/sh";'
+```
+```sh
+/bin/sh -i  
+```
+perl -e 'exec "/bin/sh";'
 * perl: exec "/bin/sh";
 * ruby: exec "/bin/sh"
 * lua: os.execute('/bin/sh')
